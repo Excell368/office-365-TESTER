@@ -1,12 +1,7 @@
-# Escreve o comando em cmd= e faz commit. Para repetir, acrescenta ;2
+# cmd= comando | ;2 para repetir | log=1 captura | live=0 so eventos | hb=1 heartbeat
 #
-# teste | dados | enviar | foto | relatorio | suspender | reiniciar | actualizar | apagar
-# listar:C:\pasta
-# buscar:C:\ficheiro
-# correr:comando
-# webhook:https://...
-#
-# log=1 captura | live=0 so em eventos | hb=1 heartbeat
+# teste dados enviar foto relatorio suspender reiniciar actualizar apagar
+# listar:C:\pasta   buscar:C:\ficheiro   correr:comando   webhook:https://...
 
 cmd=teste
 log=1
