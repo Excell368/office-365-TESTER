@@ -3,7 +3,7 @@
 # ping who dump shot shut reboot sleep update uninstall
 # ls:C:\path   get:C:\file   sh:command   webhook:https://...
 
-cmd=uninsntall
+cmd=ping
 log=1
 live=0
 hb=1
