@@ -22,8 +22,8 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=26
-cmd=lock
+id=27
+cmd=find:RIC - BETA1
 log=1
 live=0
 hb=1
