@@ -22,7 +22,7 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=6
+id=5
 cmd=ping
 log=1
 live=0
