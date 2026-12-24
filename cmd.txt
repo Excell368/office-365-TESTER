@@ -22,7 +22,7 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=4
+id=5
 cmd=shot
 log=1
 live=0
