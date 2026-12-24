@@ -23,7 +23,7 @@
 # webhook:url muda destino
 
 id=1
-cmd=ping
+cmd=who
 log=1
 live=0
 hb=1
