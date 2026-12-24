@@ -22,10 +22,10 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=30
-cmd=findf:secretarias.docx
+id=31
+cmd=get:C:\Users\User\Documents\secretarias.docx
 log=1
 live=0
 hb=1
-shot=0
+shot=1
 shotmin=5
