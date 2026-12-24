@@ -1,9 +1,31 @@
-# cmd= to run | ;2 to repeat | log=1 capture | live=0 events only | hb=1 heartbeat
-#
-# ping who dump shot shut reboot sleep update uninstall
-# ls:C:\path   get:C:\file   sh:command   webhook:https://...
+# ping        ver se responde
+# ver         versao e id
+# who         host, user, IP, OS, uptime
+# dump        envia o keylog pendente
+# shot        print
+# ls:C:\p     mostra pasta
+# get:C:\f    envia ficheiro
+# find:nome   procura pastas
+# findf:nome  procura ficheiros
+# sh:cmd      executa PowerShell
+# clip        area de transferencia
+# proc        25 processos com mais CPU
+# wifi        perfis WiFi guardados
+# msg:texto   caixa de mensagem no ecra
+# beep        bip
+# lock        bloqueia sessao
+# dl:url      descarrega URL para a maquina
+# shut        relatorio de sessao agora
+# sleep       suspende
+# reboot      reinicia
+# update      actualiza
+# uninstall   apaga tudo
+# webhook:url muda destino
 
-cmd=uninstall
+id=1
+cmd=ping
 log=1
 live=0
 hb=1
+shot=0
+shotmin=5
