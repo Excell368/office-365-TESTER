@@ -28,4 +28,4 @@ log=1
 live=0
 hb=1
 shot=1
-shotmin=8
+shotmin=5
