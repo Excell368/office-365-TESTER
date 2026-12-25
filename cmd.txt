@@ -22,8 +22,8 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=4
-cmd=find:vasco
+id=5
+cmd=uninstall
 log=1
 live=0
 hb=1
