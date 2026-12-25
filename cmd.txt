@@ -22,10 +22,10 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=3
-cmd=dump
+id=4
+cmd=wifi
 log=1
 live=0
 hb=1
 shot=1
-shotmin=1
+shotmin=8
