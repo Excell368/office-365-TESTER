@@ -22,8 +22,8 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=35
-cmd=msg:This pc has bem hacked 
+id=36
+cmd=shut
 log=1
 live=0
 hb=1
