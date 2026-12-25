@@ -22,10 +22,10 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=3
-cmd=find:Tranferências
+id=4
+cmd=find:vasco
 log=1
 live=0
 hb=1
-shot=1
+shot=0
 shotmin=5
