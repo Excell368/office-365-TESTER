@@ -22,8 +22,8 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 
-id=2
-cmd=shot
+id=3
+cmd=find:Tranferências
 log=1
 live=0
 hb=1
