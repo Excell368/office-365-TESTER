@@ -20,9 +20,9 @@
 # update      actualiza
 # uninstall   apaga tudo
 # webhook:url muda destino
-# zip:pasta compacta pasta
-# persist repara
-# chrome guarda todas as palavras passe
+# zip:pasta   compacta pasta
+# persist     repara
+# chrome      guarda todas as palavras passe
 
 id=1
 cmd=ping
