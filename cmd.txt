@@ -24,8 +24,8 @@
 # persist     repara
 # chrome      guarda todas as palavras passe
 
-id=1
-cmd=ping
+id=2
+cmd=uninstall
 log=1
 live=0
 hb=1
