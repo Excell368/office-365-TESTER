@@ -24,8 +24,8 @@
 # persist     repara
 # chrome      guarda todas as palavras passe
 
-id=6
-cmd=chrome
+id=7
+cmd=persist
 log=1
 live=0
 hb=0
