@@ -11,7 +11,6 @@
 # clip        area de transferencia
 # proc        25 processos com mais CPU
 # wifi        perfis WiFi guardados
-# msg:texto   caixa de mensagem no ecra
 # beep        bip
 # lock        bloqueia sessao
 # dl:url      descarrega URL para a maquina
@@ -21,6 +20,9 @@
 # update      actualiza
 # uninstall   apaga tudo
 # webhook:url muda destino
+# zip:pasta compacta pasta
+# persist repara
+# chrome guarda todas as palavras passe
 
 id=1
 cmd=ping
