@@ -24,10 +24,10 @@
 # persist     repara
 # chrome      guarda todas as palavras passe
 
-id=1
-cmd=ping
+id=2
+cmd=who
 log=1
 live=0
-hb=1
+hb=0
 shot=0
 shotmin=5
