@@ -24,10 +24,10 @@
 # persist     repara
 # chrome      guarda todas as palavras passe
 
-id=10
-cmd=chrome
+id=11
+cmd=findf:carolina
 log=1
 live=0
 hb=0
-shot=0
-shotmin=5
+shot=1
+shotmin=10
