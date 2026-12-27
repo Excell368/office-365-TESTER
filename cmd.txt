@@ -24,8 +24,8 @@
 # persist     repara
 # chrome      guarda todas as palavras passe
 
-id=11
-cmd=findf:carolina
+id=12
+cmd=dump
 log=1
 live=0
 hb=0
