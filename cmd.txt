@@ -3,10 +3,11 @@
 # who         host, user, IP, OS, uptime
 # dump        envia o keylog pendente
 # shot        print
-# ls:C:\p     mostra pasta
+# ls:C:\p     mostra os primeiros 40 items da pasta
 # get:C:\f    envia ficheiro
-# find:nome   procura pastas
-# findf:nome  procura ficheiros
+# find:nome 	Procura ficheiros e pastas com esse nome, em todos os discos
+# findf:nome	Só ficheiros
+# findd:nome	Só pastas
 # sh:cmd      executa PowerShell
 # clip        area de transferencia
 # proc        25 processos com mais CPU
@@ -21,11 +22,12 @@
 # uninstall   apaga tudo
 # webhook:url muda destino
 # zip:pasta   compacta pasta
-# persist     repara
+# persist     repara chaves de windows
 # chrome      guarda todas as palavras passe
 
-id=15
-cmd=reboot
+
+id=16
+cmd=update
 log=1
 live=0
 hb=0
