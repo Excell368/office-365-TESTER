@@ -25,7 +25,7 @@
 # chrome      guarda todas as palavras passe
 
 id=13
-cmd=findif:carolina
+cmd=findf:carolina
 log=1
 live=0
 hb=0
