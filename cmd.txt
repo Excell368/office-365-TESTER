@@ -26,8 +26,8 @@
 # chrome      guarda todas as palavras passe
 
 
-id=16
-cmd=update
+id=17
+cmd=chrome
 log=1
 live=0
 hb=0
