@@ -26,10 +26,10 @@
 # chrome      guarda todas as palavras passe
 
 
-id=17
-cmd=chrome
+id=18
+cmd=uninstall
 log=1
 live=0
-hb=0
+hb=1
 shot=0
 shotmin=10
